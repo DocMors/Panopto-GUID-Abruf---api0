@@ -1,0 +1,19 @@
+azure:
+  tenantId: "TENANT_ID"
+  clientId: "CLIENT_ID"
+  clientSecret: "CLIENT_SECRET"
+
+sharepoint:
+  hostname: "bcwfom.sharepoint.com"
+  sitePath: "/sites/DLS-ManagementundStudios"
+  listName: "Liste Panopto Report GUIDs"
+
+upstream:
+  url: "http://vorlesungs-aufzeichnungen.bcw-intern.local:4300/report"
+
+timer:
+  stunde: 3
+  minute: 0
+
+admin:
+  passwort: "ampel"

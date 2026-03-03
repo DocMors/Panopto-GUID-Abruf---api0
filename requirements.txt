@@ -1,0 +1,6 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+pyyaml>=6.0
+requests>=2.32.0
+msal>=1.31.0
